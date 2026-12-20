@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cisqus.github.io/sitemap.xml
